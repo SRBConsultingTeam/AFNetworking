@@ -23,7 +23,11 @@
 #if !TARGET_OS_WATCH
 
 #import <netinet/in.h>
-#import <netinet6/in6.h>
+/**
+ * Needed to be commented out because since Xcode 26.4 the following error appeared:
+ * `Use of private header from outside its module: 'netinet6/in6.h'`.
+ */
+//#import <netinet6/in6.h>
 #import <arpa/inet.h>
 #import <ifaddrs.h>
 #import <netdb.h>
